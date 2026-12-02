@@ -2,7 +2,7 @@
 
 > 挑战：C5A GitHub 入门与仓库理解
 > 复盘日期：2026-12-02
-> 说明：本文只写**真实发生**的事。2026-12-02 已完成 Fork / Clone / 分支 / Commit / Push / PR 全套操作（详见"怎么验证的"一节）；仅个人仓库截图因用户选择跳过建仓而待补。
+> 说明：本文只写**真实发生**的事。2026-12-02 已完成建个人仓库、Fork / Clone / 分支 / Commit / Push / PR 全套操作（详见"怎么验证的"一节）。
 
 ---
 
@@ -10,8 +10,8 @@
 
 | 计划 | 实际 |
 |---|---|
-| 按资料包要求完成 GitHub 账号、个人仓库、Fork、Clone、仓库分析、截图、AAR、AI日志 | **文档部分已完成**：要求核对、PDF 复核、仓库事实查证、仓库分析、README、AI日志、截图清单、AAR 初稿；**实操部分未做**：账号、仓库、Fork、Clone、截图由我本人后续完成 |
-| 一次性写完，不留空 | AI 日志与 AAR 中凡涉及账号、截图的地方故意留空，因为不能编造。这是有意识的取舍 |
+| 按资料包要求完成 GitHub 账号、个人仓库、Fork、Clone、仓库分析、截图、AAR、AI日志 | **全部完成**：文档（要求核对、PDF 复核、仓库事实查证、仓库分析、README、AI日志、AAR）+ 实操（账号、个人仓库、Fork、Clone、分支、commit、push、PR、截图）均已落地 |
+| 一次性写完，不留空 | 早期写文档时凡涉及账号/仓库/截图的地方故意留空、不编造；实操完成后按真实结果回填并复核 |
 
 ---
 
@@ -58,7 +58,7 @@
 | 仓库是否真实存在 | GitHub REST API 取仓库元数据 | 存在，Python/MIT，默认分支 main，创建于 2026-02-06 |
 | `skills/` 究竟有几个技能 | API 列目录 + 逐个打开 `SKILL.md` | 确认只有 `bank-status`、`skill-dedup` 两个 |
 | 版本漂移结论 | 对比 `SKILL.md` 原文与 README 的 CLI Reference | 确认路径与命令不一致，结论成立 |
-| 文档是否齐全 | 交付清单逐项核对 | 文档项齐全；账号信息与截图待本人补 |
+| 文档是否齐全 | 交付清单逐项核对 | 全部齐全：文档 + 账号 + 个人仓库 + 截图 |
 
 **已确认（在线核实）**：
 - [x] GitHub 用户名：Raymond-Lao，主页：https://github.com/Raymond-Lao
@@ -72,11 +72,8 @@
 - [x] 分支 `docs/zh-readme-notes` 已创建并 push 到 origin
 - [x] Commit：`beb8fe7 docs: note v0.4 command mismatch in built-in skills`（新增 `docs/zh-cn/skill-command-mismatch.md`，65 行）
 - [x] PR：https://github.com/neolaf2/neoskills/pull/7 （状态 Open）
-- [x] 截图：9 张中已完成 7 张（01/03/04/06/07/08/09）；02/05 因个人仓库未建而待补
-- [x] 验证命令 `git status` / `git log --oneline` / `git remote -v` 的输出均已截图保存
-
-**待补（建仓后填写）**：
-- [ ] `02_个人仓库.png` 与 `05_仓库分析已上传.png` 两张截图
+- [x] 个人仓库已创建：`https://github.com/Raymond-Lao/c5a-github-fundamentals`（public，含 README、仓库分析、AI 日志、AAR）
+- [x] 截图：9 张全部完成（01–09），其中 02/05 在个人仓库建成后补拍
 
 ---
 
@@ -94,7 +91,7 @@
 
 ## 六、改进方案（下次怎么做更好）
 
-1. **先做实操再写文档**：这次因为先写文档，AAR 里的"验证"一节只能留空。下次应当先完成账号→仓库→Fork→Clone→截图，再写复盘，就能写满真实细节。
+1. **先做实操再写文档**：这次先写文档、后补实操，所以「验证」一节是事后回填的，细节不如当场记录鲜活。下次应当先完成账号→仓库→Fork→Clone→截图，再写复盘，记录会更完整。
 2. **把截图命名和 Git 命令预先贴到手边**：清单已经写好，照着拍即可，避免做完操作忘了截图、再补拍时状态已经变了。
 3. **读取仓库固定三步走**：API 列目录 → raw 读关键文件 → 交叉比对 README。把这三步变成习惯，能持续避免"文档与代码不一致"造成的误判。
 4. **冲 Level 4 的下一步（已决定执行）**：在 fork 里建分支 `docs/zh-readme-notes`，把本次分析中发现的版本漂移写成 README 中文补充，commit 写清楚 `docs: note v0.4 command mismatch in bank-status SKILL.md`，push 后截图 commit 历史；随后向 `neolaf2/neoskills` 提 Pull Request（标题 `docs: note v0.4 command mismatch in built-in skills`），保留 PR 截图作为贡献记录。公众号发布是加分项，本次不做。
@@ -104,4 +101,4 @@
 
 ## 七、一句话总结
 
-**文档部分我按评分表逐项做完了，并且靠查证发现了 README 与内置技能之间的版本漂移；真正的 GitHub 操作还没有做，这部分我不会假装完成，按清单做完后再把验证结果补进本文。**
+**我按评分表逐项做完了：文档（仓库分析、README、AI日志、AAR）与 GitHub 实操（建仓、Fork、Clone、分支、commit、push、PR #7）都已完成，并靠查证发现了 README 与内置技能之间的版本漂移；个人仓库 https://github.com/Raymond-Lao/c5a-github-fundamentals 已上线，9 张截图齐全。**
