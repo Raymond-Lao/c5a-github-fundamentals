@@ -22,6 +22,21 @@ Elite 20 课程 C5A 挑战的练习产物。C5A 要求完成 GitHub 基本操作
 | `李瑞翔_C5A_仓库分析.md` | 对 `neolaf2/neoskills` 的分析：架构、技能清单、改进建议、学习收获 |
 | `李瑞翔_C5A_AAR.md` | 复盘：做了什么、学到什么、怎么验证 |
 | `李瑞翔_C5A_AI日志.md` | AI 使用全过程记录 |
+| `screenshots/` | 实操过程截图 01–09（账号、个人仓库、Fork、Clone、分析上传、分支、commit、Push、PR） |
+
+## 实操截图（screenshots/）
+
+| 编号 | 文件 | 对应操作 |
+|---|---|---|
+| 01 | `01_账号主页.png` | GitHub 账号主页（Raymond-Lao） |
+| 02 | `02_个人仓库.png` | 个人仓库 `c5a-github-fundamentals` 页面 |
+| 03 | `03_Fork成功.png` | Fork `neolaf2/neoskills` 后自己的副本页 |
+| 04 | `04_本地Clone.png` | 本地 `git remote -v` / `git status` |
+| 05 | `05_仓库分析已上传.png` | 仓库分析文档已上传到个人仓库 |
+| 06 | `06_分支列表.png` | `git branch`，含 `docs/zh-readme-notes` |
+| 07 | `07_commit历史.png` | `git log --oneline -5`，含 `beb8fe7` |
+| 08 | `08_Push后网页.png` | push 后网页上的提交记录 |
+| 09 | `09_PR截图.png` | PR #7（Open）页面 |
 
 ## 关于目标仓库
 
